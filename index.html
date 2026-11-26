@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Val-Con | The global, fan-led Valheim convention</title>
+<meta name="description" content="Val-Con is the global, fan-led Valheim convention. Watch the broadcast, explore community-built worlds and join the servers.">
+<meta name="theme-color" content="#000000">
+<!-- Demo CSP. In production send this as a real HTTP header (and add frame-ancestors). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="preload" href="assets/fonts/Norsebold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/img/night-garden.webp" as="image" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="css/tear.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="Val-Con, home">
+      <img src="assets/img/logo.webp" alt="" width="88" height="88">
+    </a>
+
+    <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle menu">
+    <label class="menu-btn" for="nav-toggle" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><path d="M4 8h20M4 14h20M4 20h20"/></svg>
+    </label>
+
+    <nav class="nav" aria-label="Main">
+      <a class="nl" href="#">About</a>
+      <details class="dd-wrap">
+        <summary class="nl">Event
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="dd">
+          <a class="nl" href="#">Stream Program</a>
+          <a class="nl" href="#">Creators</a>
+          <a class="nl" href="#">Game Servers</a>
+        </div>
+      </details>
+      <a class="nl" href="#">Merch</a>
+      <a class="nl" href="#">Contribute</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <img class="hero-img" src="assets/img/night-garden.webp" alt="" width="1920" height="1080" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <h1 class="title">The global, fan-led Valheim convention.</h1>
+        <div class="rule rule-lg" aria-hidden="true"></div>
+        <p class="lead">Gather, build, and play. Val-Con is run by Valheim fans, for Valheim fans. Watch the broadcast, wander community-built worlds, and join the servers.</p>
+        <div class="btn-row">
+          <a class="btn btn-lg" href="https://discord.gg/X7vRqH7Nta" rel="noopener">Join the Discord</a>
+          <a class="btn btn-lg btn-light" href="#watch">Watch the broadcast</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE WAYS TO TAKE PART -->
+  <section class="section divider">
+    <div class="container stack-xl">
+      <div class="stack-sm">
+        <h2 class="h2">Three ways to take part</h2>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="frame"><img src="assets/img/great-hall-card.webp" alt="Inside a fan-built great hall with glowing mushroom lights" width="800" height="600" loading="lazy"></div>
+          <h3>The Broadcast</h3>
+          <p>One curated livestream each day with community videos, live events, interviews, and panels.</p>
+          <a class="card-link" href="#">See the program</a>
+        </article>
+        <article class="card">
+          <div class="frame alt"><img src="assets/img/lake-day-card.webp" alt="A lake with a footbridge, braziers and flowers in a showcase world" width="800" height="600" loading="lazy"></div>
+          <h3>Showcase Servers</h3>
+          <p>Explore more than 120 fan-made builds, plus a modded world showing what the community has been creating.</p>
+          <a class="card-link" href="#">Visit the worlds</a>
+        </article>
+        <article class="card">
+          <div class="frame"><img src="assets/img/night-garden-card.webp" alt="A walled garden at night with a glowing blue orb and a lit hall behind" width="800" height="600" loading="lazy"></div>
+          <h3>Hype Week Servers</h3>
+          <p>Fifteen community-hosted playthroughs, from vanilla survival to heavily modded worlds.</p>
+          <a class="card-link" href="#">Pick a server</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="section" id="watch">
+    <div class="container stack-lg">
+      <div class="stack-sm">
+        <h2 class="h2">Watch the broadcast</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p class="muted measure">A curated livestream each day of the convention, on YouTube and Twitch.</p>
+      </div>
+      <div class="frame-wide">
+        <video autoplay muted loop playsinline controls preload="metadata" poster="assets/img/night-garden.webp" aria-label="Preview loop of Val-Con showcase worlds">
+          <source src="assets/video/showcase-loop.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="https://www.youtube.com/@valconevent" rel="noopener">Watch on YouTube</a>
+        <a class="btn btn-light" href="https://www.twitch.tv/valconevent" rel="noopener">Watch on Twitch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCORD -->
+  <section class="section discord">
+    <img class="discord-mark" src="assets/img/symbol.webp" alt="" width="640" height="640" loading="lazy">
+    <div class="container discord-inner">
+      <h2 class="h2">Join the community on Discord</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="measure">Bring your friends, or come solo and leave with a crew. Server details and event news live here.</p>
+      <a class="btn btn-lg" href="https://discord.gg/X7vRqH7Nta" rel="noopener">Join the Discord</a>
+    </div>
+  </section>
+
+  <!-- SPONSORS + VOLUNTEERS -->
+  <section class="section section-tight divider-top">
+    <div class="container stack-xl">
+      <div class="stack-md">
+        <h2 class="h3-gold">Sponsors</h2>
+        <div class="tiles">
+          <a class="tile" href="https://www.gtxgaming.co.uk/" rel="noopener"><span>GTX Gaming<small>[logo]</small></span></a>
+          <a class="tile" href="https://valheim.shop/" rel="noopener"><span>Grimfrost<small>[logo]</small></span></a>
+          <a class="tile" href="https://lizarddoggo.com/collections/valheim" rel="noopener"><span>Heroic Replicas<small>[logo]</small></span></a>
+        </div>
+      </div>
+      <div class="volunteer">
+        <p>Want to help organise and moderate the event? Join our volunteer crew.</p>
+        <a class="btn btn-light" href="https://forms.gle/u1zFbkhW8w2rZAwr9" rel="noopener">Volunteer sign-up</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <img src="assets/img/logo.webp" alt="Val-Con" width="112" height="112" loading="lazy">
+        <p>The global, fan-led Valheim convention.</p>
+      </div>
+      <nav aria-label="Watch">
+        <h2 class="fh">Watch Val-Con</h2>
+        <a class="fl" href="https://www.youtube.com/@valconevent" rel="noopener">YouTube</a>
+        <a class="fl" href="https://www.twitch.tv/valconevent" rel="noopener">Twitch</a>
+      </nav>
+      <nav aria-label="Socials">
+        <h2 class="fh">Socials</h2>
+        <a class="fl" href="https://discord.gg/X7vRqH7Nta" rel="noopener">Discord</a>
+        <a class="fl" href="https://www.facebook.com/people/Val-Con/61567742218389" rel="noopener">Facebook</a>
+        <a class="fl" href="https://www.instagram.com/valconevent/" rel="noopener">Instagram</a>
+        <a class="fl" href="https://linktr.ee/valconevent" rel="noopener">All links</a>
+      </nav>
+      <nav aria-label="About and policies">
+        <h2 class="fh">About</h2>
+        <a class="fl" href="mailto:valcon.fan.event@gmail.com">Contact</a>
+        <a class="fl" href="#">Website archive</a>
+        <a class="fl" href="#">Privacy policy</a>
+        <a class="fl" href="#">Data retention</a>
+        <a class="fl" href="#">Code of conduct</a>
+      </nav>
+    </div>
+    <div class="legal">
+      <p>© 2024–2026 Val-Con. All rights reserved. Valheim is copyright of Iron Gate Studio and is not affiliated with this event or website.</p>
+      <p>Redesigned and developed by sapphirepegasus</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
